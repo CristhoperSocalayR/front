@@ -8,7 +8,7 @@ export const MS_SUPPLIER_URL = 'https://suppli-p5hl.onrender.com/NPH/suppliers';
 
 export const MS_MOVEMENT_KARDEX_URL = 'https://microserviciostitulacion-production-ecc0.up.railway.app/NPH/movement-kardex';
 
-export const MS_SHED_URL = 'https://shed-o62z.onrender.com/NPH/sheds';
+export const MS_SHED_URL = 'https://microserviciostitulacion-ceuj.onrender.com/NPH/sheds';
 
 //Frank Gallo  UBIGEO | TIPO DE KARDEX
 
@@ -56,3 +56,4 @@ export const MS_CICLOVIDA_URL = 'https://nph-ciclodevida.onrender.com/cicloVida'
 export const MS_EGG_PRODUCTION_URL = 'https://ms-egg-production.onrender.com/egg-production';
 
 export const MS_UTILITY_DIARY_URL = 'https://ms-additionalcost.onrender.com/api/utilitydiary';
+
